@@ -1,0 +1,1119 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Inter", sans-serif;
+}
+
+.main {
+    width: 100%;
+    border: 0px solid black;
+    box-sizing: border-box;
+}
+
+.header-section {
+    width: 100%;
+    border: 0px solid rgb(15, 223, 205);
+    box-sizing: border-box;
+    box-shadow: 0 1px 5px 0 gray;
+}
+
+.header {
+    max-width: 1170px;
+    margin: auto;
+    border: 0px solid rgb(84, 29, 185);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px;
+    box-sizing: border-box;
+}
+
+.header-logo img {
+    flex-basis: 204px;
+}
+
+.header-right {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-right-whatsapp {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+    background-color: transparent;
+    border-radius: 8px;
+    border: 1px solid #27AE60;
+    padding: 10px;
+    color: #27AE60;
+    cursor: pointer;
+}
+
+.header-right-callUs {
+    background-color: transparent;
+    border-radius: 8px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: none;
+    background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
+    color: white;
+}
+
+.carrer-opportunities-section {
+    width: 100%;
+}
+
+.carrer-opportunties {
+    margin: auto;
+    max-width: 1170px;
+    border: 0px chocolate solid;
+    box-sizing: border-box;
+    display: flex;
+    gap: 1%;
+    padding: 22px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.carrer-content {
+    flex-basis: 50%;
+    border: 0px chocolate solid;
+    box-sizing: border-box;
+}
+
+.carrer-content h1 span {
+    color: #2699FB;
+    background-image: url(../images/Vector\ 63.png);
+    background-repeat: no-repeat;
+    background-position-y: bottom;
+
+
+}
+
+.carrer-content h1 {
+
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 68px;
+    margin-bottom: 20px;
+}
+
+.carrer-content p {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 35px;
+}
+
+.carrer-content ul {
+    margin-top: 14px;
+}
+
+.carrer-content ul li {
+    font-family: Inter;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 33px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    padding: 0;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+
+}
+
+.download-button {
+    display: flex;
+    padding-top: 20px;
+    box-sizing: border-box;
+    gap: 18px;
+}
+
+.download-button button:nth-child(1) {
+    background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
+    border: none;
+    flex-basis: 278px;
+    height: 60px;
+    top: 568px;
+    left: 158px;
+    padding: 16px 48px 16px 48px;
+    gap: 8px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+    color: white;
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    box-shadow: 0px 4px 14px 2px #2699FB61;
+}
+
+.download-button button:nth-child(2) {
+    padding: 16px 28px 16px 28px;
+    font-size: 18px;
+    flex-basis: 278px;
+    font-weight: 500;
+    border: rgb(209, 206, 206) 0.5px solid;
+    line-height: 28px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.carrer-form {
+    flex-basis: 48%;
+    border: 0px rgb(30, 210, 54) solid;
+    box-sizing: border-box;
+
+}
+
+
+.carrer-form form {
+    position: relative;
+}
+
+.form-box {
+    width: 410px;
+    height: 491.9px;
+    top: 34px;
+    padding-left: 40px;
+    gap: 24px;
+    border-radius: 8px;
+    background-color: white;
+    display: flex;
+    z-index: 999;
+    position: relative;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0px 1px 2px 0px #1018280F;
+    box-sizing: border-box;
+    box-shadow: 0px 1px 3px 0px #1018281A;
+}
+
+.enquire-now {
+    position: relative;
+    top: 10px;
+    display: grid;
+    gap: 10px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 29.05px;
+    padding-bottom: 20px;
+}
+
+
+.user-name div {
+    padding-top: 10px
+    
+}
+
+.user-name div input {
+    width: 270px;
+    height: 25px;
+    border: rgb(201, 198, 198) .5px solid;
+    padding: 10px;
+    border-radius: 8px;
+box-sizing: border-box
+
+}
+
+.carrer-form form::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 552px;
+    height: 552px;
+    border-radius: 50%;
+    background: #E9F5FF;
+}
+
+.register-button button {
+    width: 100%;
+    height: 45px;
+    margin-top: 15px;
+    color: white;
+    border: none;
+    background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    box-shadow: 0px 1px 2px 0px #1018280D;
+box-sizing: border-box;
+    box-shadow: 0px 4px 14px 2px #2699FB61;
+
+}
+
+.number-and-content-section {
+    width: 100%;
+    border: #0ACEFE 0px solid;
+    margin-top: 100px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.number-and-content-fix-width {
+    max-width: 1170px;
+    margin: auto;
+    padding: 22px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    border: #27AE60 0px solid;
+    box-shadow: 0px 4px 80px -2px #002F5814;
+}
+
+.number-and-content-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 25px;
+}
+
+.column1 {
+    border: #0ACEFE 0px solid;
+    box-sizing: border-box;
+    padding: 15px;
+}
+
+.heading {
+    color: #2699FB;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36.31px;
+}
+
+.heading-text {
+    font-size: 16px;
+    box-sizing: border-box;
+    font-weight: 400;
+    line-height: 24px;
+    padding-top: 15px;
+}
+
+.highlights-course {
+    background: #F7FAFF;
+    width: 100%;
+    margin-top: 105px;
+    border: #2699FB 0px solid;
+    box-sizing: border-box;
+}
+
+.course-heading {
+    max-width: 1170px;
+    margin: auto;
+    box-sizing: border-box;
+    padding: 22px;
+}
+
+.course-heading h1 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 43.57px;
+}
+
+.course-heading p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    padding-top: 15px;
+    box-sizing: border-box;
+}
+
+.course-content-row1 {
+
+    padding-top: 35px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-bottom: 30px;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.row1 {
+    flex-basis: 29%;
+    display: flex;
+    background-color: #fff;
+    padding: 15px;
+
+    border-radius: 8px;
+
+}
+
+.row1 h3,
+.row1 p {
+    font-size: 14px;
+    padding-left: 10px;
+    box-sizing: border-box;
+}
+
+.row1 div img {
+    background: #E9F8FF;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    height: 70px;
+}
+.book-free-classes-button {
+    display: flex;
+    padding-bottom: 70px;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    border: none;
+}
+
+.book-free-classes-button button {
+    width: 220px;
+    height: 50px;
+    color: white;
+    border-radius: 8px;
+    font-size: 20px;
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    box-shadow: 0px 4px 14px 2px #2699FB61;
+    font-weight: 700;
+    line-height: 28px;
+    border: none;
+    background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
+
+}
+
+.carrer-digital-marketing-section {
+    width: 100%;
+    padding-top: 35px;
+    border: #0ACEFE 0px solid;
+    box-sizing: border-box;
+    padding-bottom: 145px;
+
+}
+
+.carrer-digital-marketing-fix-width {
+    max-width: 1170px;
+    margin: auto;
+    border: #27AE60 0px solid;
+    box-sizing: border-box;
+}
+
+.carrer-digital-marketing-fix-width h3 {
+    text-align: center;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 53.25px;
+}
+
+.carrer-digital-marketing-fix-width p {
+    text-align: center;
+    font-size: 18px;
+    padding-top: 15px;
+    font-weight: 400;
+    line-height: 27px;
+
+}
+
+.carrer-digital-marketing-cards {
+    display: flex;
+    max-width: 1170px;
+    gap: 28px;
+}
+
+.cards-row1 {
+    box-shadow: 0px 4px 20px -2px #002F5814;
+    flex-basis: 50%;
+    height: 278px;
+    margin-top: 25px;
+    border-radius: 8px;
+    padding: 19px 30px;
+    box-sizing: border-box;
+    border: 1px;
+}
+
+.cards-row1 div {
+    background: #FFFFFF;
+    border-radius: 8px;
+    width: 56px;
+    height: 56px;
+    display: block;
+    border: gold solid 0px;
+    box-shadow: 0px 0px 0px 4px #F2F4F7;
+    box-shadow: 0px 1px 2px 0px #1018280F;
+    box-shadow: 0px 1px 3px 0px #1018281A;
+}
+
+.cards-row1 div img {
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.cards-row1 h5 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 24px;
+    padding-left: 1px;
+    box-sizing: border-box;
+    padding-top: 15px;
+    padding-bottom: 5px;
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 21.78px;
+    letter-spacing: 0.02em;
+
+
+}
+
+.cards-row1 p {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+    margin-left: -15px;
+}
+
+.certification-section {
+    width: 100%;
+    background: #F7FAFF;
+    border: #0ACEFE 0px solid;
+    box-sizing: border-box;
+
+}
+
+.certification-section-fix-width {
+    max-width: 1170px;
+    border: #27AE60 0px solid;
+    box-sizing: border-box;
+    display: flex;
+    gap: 3%;
+    margin: auto;
+}
+
+.certification-content {
+    flex-basis: 50%;
+}
+
+.certification-heading {
+    width: 100%;
+    border: fuchsia 0px solid;
+    padding-top: 20px;
+
+}
+
+.certification-heading h4 {
+    padding-bottom: 10px;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 43.57px;
+}
+
+.certification-heading p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+}
+
+.certification-content-cards-with-image {
+
+    border: forestgreen 0px solid;
+    width: 100%;
+
+
+    margin-top: 50px;
+
+}
+
+.certification-cards-bgcolor {
+
+    flex-basis: 20%;
+
+}
+
+.certification-cards-bgcolor img {
+    background: #E9F5FF;
+    padding: 10px;
+    border-radius: 4px;
+    margin: 19px;
+}
+
+.certification-cards-content {
+    flex-basis: 80%;
+}
+
+.certification-cards {
+    display: flex;
+    gap: 10px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 20px -2px #002F5814;
+    border: red solid 0px;
+    background: #FFFFFF;
+    margin-top: 27px;
+    justify-content: space-between;
+}
+
+.certification-cards div h4 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24.2px;
+    padding: 15px 0px;
+}
+
+.certification-cards div p {
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+}
+
+.book-classes-free button {
+    border: none;
+    background: #2699FB 50.16%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    color: white;
+    width: 200px;
+    height: 60px;
+    border-radius: 8px;
+    margin-top: 70px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    margin-bottom: 80px;
+}
+
+.certification-image {
+    flex-basis: 47%;
+    padding-top: 10px;
+}
+
+.certification-image-bgcolor {
+    background: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    background-image: url(../images/image\ 136.png), url(../images/Ellipse\ 94.png);
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
+
+
+}
+
+.certification-image-bgcolor img {
+    padding-top: 17px;
+    padding-bottom: 30px;
+    padding-left: 50px;
+}
+
+.curriculum-section {
+    margin-top: 30px;
+    width: 100%;
+}
+
+.curriculum-heading {
+    max-width: 1170px;
+    margin: auto;
+}
+
+.curriculum-heading h5 {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 43.25px;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.curriculum-heading p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.curriculum-menulist {
+    max-width: 1170px;
+    padding-bottom: 30px;
+}
+
+.curriculum-menulist ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.curriculum-menulist ul li {
+    list-style: none;
+    font-size: 16px;
+    font-weight: 400;
+    outline: none;
+    border: none;
+    line-height: 24px;
+}
+
+.curriculum-menulist ul li a {
+    font-size: 18px;
+    font-weight: 500;
+    outline: none;
+    border: none;
+    line-height: 21.78px;
+    color: #43505B;
+    box-sizing: border-box;
+    margin-bottom: 80px;
+}
+
+.li-box:hover {
+    height: 20px;
+    flex-basis: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    box-sizing: border-box;
+    background: #F2F4F7;
+    border-bottom: 3px solid #2699FB;
+}
+
+.digital-marketing-course-detail {
+    width: 100%;
+    margin-top: 30px;
+    margin-bottom: 60px;
+}
+
+.digital-marketing-course-subdetail {
+    max-width: 1170px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    
+    box-shadow: 0px 4px 20px -2px #002F5814;
+    padding: 25px;
+    border-radius: 8px;
+
+}
+
+.digital-marketing-course-subdetail div {
+    padding-bottom: 15px;
+    flex-basis: 50%;
+}
+
+.digital-marketing-course-row {
+    padding-left: 10px;
+}
+
+.download-curriculum {
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    box-shadow: 0px 4px 14px 2px #2699FB61;
+    width: 288px;
+    border: none;
+    color: white;
+    margin-left: 30%;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10%;
+    line-height: 28px;
+    height: 60px;
+    border-radius: 8px;
+    background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
+
+}
+
+.learn-digital-marketing {
+    background: #F7FAFF;
+    width: 100%;
+}
+
+.learn-digital-marketing-fix-width {
+    border: #43505B 0px solid;
+    box-sizing: border-box;
+    max-width: 1170px;
+    margin: 35px auto;
+}
+
+.learn-digital-marketing-heading h4 {
+    padding-top: 30px;
+    box-sizing: border-box;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 43.57px;
+    margin-bottom: 10px;
+}
+
+.learn-digital-marketing-heading p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    margin-bottom: 40px;
+}
+
+.learn-digital-marketing-cards-using-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 0.5fr);
+    grid-gap: 2.3%;
+    margin-bottom: 15px;
+}
+
+.learn-digital-marketing-subcards {
+    width: 370px;
+    height: 284px;
+    border-radius: 8px;
+    background-color: white;
+    box-sizing: border-box;
+    border: #0ACEFE 0px solid;
+    margin-bottom: 10px;
+}
+
+.svg-logo {
+    padding: 35px;
+    box-sizing: border-box;
+}
+
+.svg-logo-text b {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24.2px;
+    padding-left: 35px;
+    box-sizing: border-box;
+}
+
+.svg-logo-text p {
+    padding: 15px 35px;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+
+}
+
+.learn-digital-marketing-button {
+    margin-top: 15px;
+    margin-bottom: 45px;
+    color: white;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    margin-left: 450px;
+    background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    box-shadow: 0px 4px 14px 2px #2699FB61;
+    width: 253px;
+    height: 60px;
+    padding: 16px 48px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.our-student-section {
+    width: 100%;
+    border: #0ACEFE 0px solid;
+    box-sizing: border-box;
+    margin-bottom: 50px;
+}
+
+.our-student-inner-section {
+    max-width: 1170px;
+    margin: auto;
+    border: #27AE60 0px solid;
+    box-sizing: border-box;
+}
+
+.our-student-heading h3 {
+    text-align: center;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 53.25px;
+    margin-bottom: 20px;
+    color: #0A2134;
+}
+
+.our-student-heading p {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    margin-bottom: 20px;
+    color: #0A2134;
+}
+
+.our-student-cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.our-student-subcards {
+    flex-basis: 570px;
+    height: 285px;
+    border-radius: 8px;
+    background: #FFFFFF;
+    box-shadow: 0px 4px 20px -2px #002F5814;
+    margin-bottom: 35px;
+}
+
+.our-student-subcards-using-flex {
+    display: flex;
+    padding: 15px;
+    box-sizing: border-box;
+
+}
+
+.image-name {
+    margin-left: 11px;
+    margin-top: 17px;
+}
+
+.image-name b {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24.2px;
+    color: #0A2134;
+
+}
+
+.image-name p {
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+    color: #0A2134;
+
+
+}
+
+.image-name-para {
+    padding: 15px;
+}
+
+.image-name-para p {
+    color: #0A2134;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+
+}
+
+.ready-to-start-section {
+    width: 100%;
+    border: #0ACEFE 0px solid;
+    box-sizing: border-box;
+    margin-bottom: 60px;
+    padding-left: 11px;
+}
+
+.ready-to-start-inner {
+    border: #0A2134 0px solid;
+    box-sizing: border-box;
+    max-width: 1170px;
+    height: 400px;
+    position: relative;
+    border-radius: 16px;
+    background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
+    margin: auto;
+}
+
+.ready-to-start-inner::after {
+    content: "";
+    position: absolute;
+    background-image: url(../images/image\ 145.png), url(../images/image\ 146.png);
+    background-repeat: no-repeat;
+    background-position: left center, right center;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.ready-to-start-inner-heading {
+    text-align: center;
+}
+
+.ready-to-start-inner-heading h3 {
+    padding-top: 66px;
+    box-sizing: border-box;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 53.25px;
+    color: #FFFFFF;
+}
+
+.ready-to-start-inner-heading p {
+    padding-top: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 30px;
+    color: #FFFFFF;
+
+}
+
+.ready-to-start-inner-heading button {
+    margin-top: 10px;
+    background: #FFFFFF;
+    width: 253px;
+    height: 60px;
+    border-radius: 8px;
+    box-shadow: 0px 1px 2px 0px #1018280F;
+    box-shadow: 0px 1px 3px 0px #1018281A;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    border: none;
+}
+
+.digital-marketing-course-faqs-section {
+    width: 100%;
+    background: #F7FAFF;
+    border: #0ACEFE 0px solid;
+    box-sizing: border-box;
+}
+
+.digital-marketing-course-faqs-inner {
+    max-width: 1170px;
+    margin: auto;
+}
+
+.digital-marketing-course-faqs-heading {
+    text-align: center;
+    padding-top: 60px;
+    box-sizing: border-box;
+}
+
+.digital-marketing-course-faqs-heading h3 {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 53.25px;
+    color: #0A2134;
+}
+
+.digital-marketing-course-faqs-heading p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    color: #0A2134;
+}
+
+.digital-marketing-course-faqs-box {
+    width: 770px;
+    height: 143px;
+    border-radius: 8px;
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    border-image-source: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
+    margin: 40px auto;
+    background-color: white;
+}
+
+.digital-marketing-course-faqs-box p {
+    padding: 10px 30px;
+
+}
+
+.subheading4 {
+    display: flex;
+    padding: 10px 30px;
+    justify-content: space-between;
+}
+
+.subheading4 h4 {
+    color: #2699FB;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 21.78px;
+}
+
+.digital-marketing-course-faqs-subbox-width100percent {
+    width: 100%;
+}
+
+.digital-marketing-course-faqs-subbox-fixwidth {
+    width: 61%;
+    height: 43px;
+    text-align: center;
+    display: flex;
+    border-radius: 8px;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px auto;
+    padding: 10px 30px;
+    background-color: white;
+    box-shadow: 0px 3px 2px 0px #1018280D;
+
+}
+
+.digital-marketing-course-faqs-subbox-fixwidth h4 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 21.78px;
+}
+
+.digital-marketing-course-faqs-button {
+    margin-left: 40%;
+    margin-bottom: 5%;
+    background: linear-gradient(93.77deg, #0ACEFE -6.36%, #2699FB 50.16%);
+    width: 253px;
+    height: 60px;
+    padding: 16px 48px;
+    border-radius: 8px;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #FFFFFF;
+    box-shadow: 0px 1px 2px 0px #1018280D;
+    box-shadow: 0px 4px 14px 2px #2699FB61;
+}
+.top-company-section {
+    width: 100%;
+    box-sizing: border-box;
+    border: yellow 0px solid;
+    margin-bottom: 30px;
+}
+.top-company-inner {
+    border: greenyellow 0px solid;
+    box-sizing: border-box;
+    max-width: 1170px;
+    margin-top: 25px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.top-company-inner h4 {
+    font-size: 36px;
+    margin-top: 35px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    line-height: 43.57px;
+
+}
+.footer-section {
+    width: 100%;
+    background: #0A2540;
+    text-align: center;
+    border: #0A2134 0px solid;
+    box-sizing: border-box;
+}
+hr {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.footer-section img {
+    margin: 35px 35px 15px 35px;
+}
+.footer-last-para {
+    padding-bottom: 30px; 
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+.footer-para {
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+.footer-last-para a {
+    color: white;
+    text-decoration: underline;
+}

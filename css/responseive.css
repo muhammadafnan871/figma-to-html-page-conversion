@@ -1,0 +1,1588 @@
+/* 
+Section 1 is ok 
+Section 2 is ok
+Section 3 is ok
+Section 4 is ok
+Section 5 is ok
+Section 6 is ok
+Section 7 is ok
+Section 8 is ok
+
+*/
+
+@media only screen and (min-width:200px) and (max-width:320px) {
+
+    /* its for header section  */
+    .header-section {
+        width: 123.0% !important;
+    }
+
+    .header {
+        flex-direction: column;
+    }
+
+    .header-logo {
+        margin-bottom: 10px !important;
+    }
+
+    .header-logo img {
+        width: 113% !important;
+    }
+
+    /* its for carrer opportunties section */
+    .carrer-opportunities-section {
+        width: 122.9% !important;
+    }
+
+    .carrer-opportunties {
+        flex-direction: column !important;
+        padding: 8px !important;
+        box-sizing: border-box !important;
+    }
+
+    .carrer-content h1 {
+        font-size: 34px !important;
+        line-height: 39px !important;
+    }
+
+    .carrer-content p {
+        font-size: 22px !important;
+        line-height: 30px !important;
+    }
+
+    .carrer-content ul li {
+        font-size: 19px !important;
+        line-height: 16px !important;
+        padding-bottom: 10px !important;
+        box-sizing: border-box !important;
+    }
+
+    .download-button {
+        gap: 14px !important;
+        flex-wrap: wrap !important;
+        box-sizing: border-box !important;
+    }
+
+    .download-button button:nth-child(1) {
+        font-size: 22px !important;
+        height: 38px !important;
+        line-height: 28px !important;
+        padding: 0px !important;
+        flex-basis: 82% !important;
+        box-sizing: border-box !important;
+    }
+
+    .download-button button:nth-child(2) {
+        font-size: 22px !important;
+        line-height: 28px !important;
+        padding: 0px !important;
+        height: 38px !important;
+        flex-basis: 82% !important;
+        box-sizing: border-box !important;
+    }
+
+    .carrer-form form::after {
+        content: "";
+        display: none;
+    }
+
+    .form-box {
+        left: -9% !important;
+        top: 34px !important;
+        width: 117% !important;
+        height: 444px !important;
+        box-sizing: border-box !important;
+    }
+
+    .user-name div label {
+        font-size: 22px !important;
+    }
+
+    .user-name div input {
+        width: 106% !important;
+        height: 33px !important;
+        font-size: 19px !important;
+    }
+
+    .register-button button {
+        font-size: 25px !important;
+        box-sizing: border-box !important;
+    }
+
+    /* its a number and content row */
+    .number-and-content-section {
+        width: 122.9% !important;
+    }
+
+    .number-and-content-row {
+        flex-wrap: wrap;
+    }
+
+    .course-content-row1 {
+        justify-content: space-around !important;
+    }
+
+    .column1 {
+        padding: 0px 0px 15px 0px !important;
+        box-sizing: border-box !important;
+        flex-basis: 100% !important;
+    }
+
+    .heading {
+        font-size: 32px !important;
+        line-height: 36.31px !important;
+        padding-bottom: 7px !important;
+    }
+
+    .heading-text {
+        font-size: 20px !important;
+        padding-top: 0px !important;
+    }
+
+    /* its a course highlights section */
+    .highlights-course {
+        width: 122.9% !important;
+    }
+
+    .course-heading {
+        padding: 0 ! important;
+    }
+
+    .course-heading h1 {
+        font-size: 27px !important;
+        line-height: 43.57px !important;
+        padding-left: 17px;
+    }
+
+    .pp1 {
+        font-size: 22px !important;
+        line-height: 23px !important;
+        padding-left: 17px ! important;
+    }
+
+    .row1 div img {
+        width: 100px !important;
+        height: 100px !important;
+    }
+
+    .course-heading h3 {
+        font-size: 23px !important;
+        line-height: 22.57px !important;
+    }
+
+    .p1p {
+        font-size: 23px !important;
+        line-height: 22px !important;
+    }
+
+    .row1 {
+        flex-basis: 87% !important;
+    }
+
+    /* its a carrer digital marketing section */
+    .carrer-digital-marketing-section {
+        width: 122.9% !important;
+    }
+
+    .carrer-digital-marketing-cards {
+        flex-wrap: wrap !important;
+        justify-content: space-evenly !important;
+    }
+
+    .carrer-digital-marketing-fix-width h3 {
+        font-size: 29px !important;
+        line-height: 39.57px !important;
+    }
+
+    .cards-row1 {
+        flex-basis: 76% !important;
+    }
+
+
+    .pp {
+        font-size: 22px !important;
+        margin-left: 0 ! important;
+        line-height: 25px ! important;
+        text-align: start ! important;
+
+    }
+
+    .cards-row1 {
+        flex-basis: 89% !important;
+    }
+
+    .carrer-digital-marketing-section {
+        padding: 15px !important;
+        box-sizing: border-box !important;
+    }
+
+    .carrer-digital-marketing-cards {
+        gap: 15px ! important;
+    }
+
+    .cards-row1 {
+        padding: 19px ! important;
+    }
+
+    .ppp {
+        padding-left: 0px ! important;
+        font-size: 22px ! important;
+    }
+
+    .cards-row1 h5 {
+        font-size: 25px !important;
+    }
+
+    /* its for certification section */
+    .certification-section {
+        width: 122.9% !important;
+        padding: 40px ! important;
+    }
+
+    .certification-section-fix-width {
+        flex-direction: column !important;
+    }
+
+    .certification-cards {
+        width: 104% !important;
+        padding: 5px !important;
+    }
+
+    .certification-image-bgcolor {
+        width: 104% !important;
+    }
+
+    .certification-image-bgcolor {
+        background-image: url(../images/image\ 136.png) !important;
+    }
+
+    .jaipur-center-certificate {
+        width: 95% !important;
+        position: relative;
+        left: -41px !important;
+
+    }
+
+    /* its a curriculum section */
+    .curriculum-section {
+        width: 121.9% !important;
+    }
+
+    .curriculum-heading h5 {
+        font-size: 28px ! important;
+        line-height: 36.25px ! important;
+    }
+
+    .curriculum-heading p {
+        font-size: 15px ! important;
+        line-height: 20px ! important;
+    }
+
+    .curriculum-menulist ul {
+        flex-wrap: wrap !important;
+    }
+
+    .curriculum-menulist ul div {
+        flex-basis: 41% !important;
+        padding: 3px !important;
+    }
+
+    .curriculum-menulist ul li a {
+        font-size: 13px !important;
+        padding: 11px ! important;
+    }
+
+    .digital-marketing-course-subdetail {
+        flex-wrap: wrap !important;
+        width: 88% !important;
+    }
+
+    .digital-marketing-course-subdetail div {
+        flex-basis: 100% !important;
+    }
+
+    .digital-marketing-course-row {
+        padding-left: 2px !important;
+        font-size: 13px !important;
+    }
+
+    .download-curriculum {
+        width: 54% !important;
+        font-size: 15px !important;
+        height: 40px !important;
+    }
+
+    /*learn digital marketing section  */
+    .learn-digital-marketing {
+        width: 122.9% ! important;
+    }
+
+    .learn-digital-marketing-heading {
+        padding: 15px ! important;
+    }
+
+    .learn-digital-marketing-heading h4 {
+        font-size: 24px !important;
+        line-height: 43.57px !important;
+    }
+
+    .learn-digital-marketing-cards-using-grid {
+        grid-template-columns: repeat(1, 0.5fr) !important;
+        padding: 15px ! important;
+    }
+
+    .learn-digital-marketing-subcards {
+        width: 347px !important;
+    }
+
+    .learn-digital-marketing-button {
+        margin-left: 100px ! important;
+        margin-top: 193px ! important;
+        width: 184px ! important;
+        height: 46px ! important;
+        padding: 10px ! important;
+    }
+
+    /* its a our student section */
+    .our-student-heading h3 {
+        font-size: 36px ! important;
+        line-height: 38.57px !important;
+    }
+
+    .our-student-inner-section {
+        padding: 20px !important;
+        width: 122.9% !important;
+    }
+
+    .our-student-cards {
+        flex-wrap: wrap !important;
+    }
+
+    .our-student-subcards {
+        flex-basis: 280px !important;
+        height: 378px !important;
+    }
+
+    /* its a ready to start section */
+    .ready-to-start-section {
+        width: 122% ! important;
+        padding: 18px ! important;
+    }
+
+    .ready-to-start-inner {
+        height: 317px ! important;
+    }
+
+    .ready-to-start-inner::after {
+        content: "";
+        background-image: url(), url() ! important;
+    }
+
+    .ready-to-start-inner-heading h3 {
+        font-size: 30px ! important;
+        line-height: 36.25px ! important;
+    }
+
+    .ready-to-start-inner-heading p {
+        font-size: 17px ! important;
+        line-height: 20px ! important;
+    }
+
+    .ready-to-start-inner-heading button {
+        width: 198px ! important;
+        height: 45px ! important;
+        font-size: 18px ! important;
+    }
+ /* its a faqs section */
+ .digital-marketing-course-faqs-section {
+    width: 122.7% ! important;
+}
+
+.digital-marketing-course-faqs-heading h3 {
+    font-size: 32px ! important;
+    line-height: 38.57px ! important;
+}
+
+.digital-marketing-course-faqs-heading p {
+    font-size: 15px ! important;
+    line-height: 17.57px ! important;
+    padding: 10px ! important;
+}
+.digital-marketing-course-faqs-box {
+    margin: 10px ! important;
+    width: 94% ! important;
+    height: 200px ! important;
+}
+.digital-marketing-course-faqs-subbox-fixwidth {
+    width: 80% ! important;
+}
+
+.digital-marketing-course-faqs-button {
+    margin: 0px 0px 3% 16% ! important;
+    width: 50% ! important;
+    height: 43% !important;
+    padding: 7px ! important;
+}
+/* its a top company section */
+.top-company-inner h4{
+    font-size: 21px !important;
+    line-height: 25px !important;
+ }
+ .top-company-inner img{
+    width: 123% !important;
+}
+/* its a footer section */
+.footer-section{
+    width: 122.9% !important;
+}
+.footer-para{
+    padding: 34px !important;
+}
+}
+
+@media only screen and (min-width:321px) and (max-width:375px) {
+
+    /* its for header section  */
+    .header-section {
+        width: 104.5% !important;
+    }
+
+    .header {
+        flex-direction: column;
+    }
+
+    /* its for carrer opportunties section */
+    .carrer-opportunities-section {
+        width: 104.5% !important;
+    }
+
+    .carrer-opportunties {
+        flex-direction: column !important;
+        padding: 5px !important;
+    }
+
+    .carrer-content h1 {
+        font-size: 33px !important;
+        line-height: 37px !important;
+    }
+
+    .carrer-content p {
+        font-size: 19px !important;
+        line-height: 24px !important;
+    }
+
+    .carrer-content ul li {
+        font-size: 17px !important;
+        line-height: 24px !important;
+    }
+
+    .download-button button:nth-child(1) {
+        font-size: 16px !important;
+        line-height: 28px !important;
+        height: 38px !important;
+        padding: 0px !important;
+        flex-basis: 104% !important;
+    }
+
+    .download-button button:nth-child(2) {
+        font-size: 16px !important;
+        line-height: 28px !important;
+        padding: 0px !important;
+        flex-basis: 128% !important;
+    }
+
+    .carrer-form form::after {
+        content: "";
+        display: none;
+    }
+
+    .form-box {
+        top: 34px !important;
+        width: 335px !important;
+        height: 444px !important;
+    }
+
+    .user-name div input {
+        width: 242px !important;
+
+    }
+
+    /* its a number and content row */
+    .number-and-content-section {
+        width: 104.5% !important;
+        padding: 17px ! important;
+    }
+
+    .number-and-content-fix-width {
+        padding: 7px ! important;
+    }
+
+    .number-and-content-row {
+        flex-wrap: wrap;
+    }
+
+    .number-and-content-row {
+        padding-left: 0 !important;
+        ;
+    }
+
+    .column1 {
+        padding: 0px 0px 10px 0px !important;
+        box-sizing: border-box !important;
+        flex-basis: 50% !important;
+    }
+
+    .heading {
+        font-size: 32px !important;
+        line-height: 36.31px !important;
+    }
+
+    .heading-text {
+        font-size: 16px !important;
+        padding-top: 0px !important;
+    }
+
+    /* its a course highlights section */
+    .highlights-course {
+        width: 104.5% !important;
+    }
+
+    .pp1 {
+        font-size: 22px !important;
+        line-height: 23px !important;
+        padding-left: 17px ! important;
+    }
+
+    .course-content-row1 {
+        justify-content: space-around !important;
+    }
+
+    .row1 div img {
+        width: 81px !important;
+        height: 100px !important;
+    }
+
+    .course-heading h1 {
+        font-size: 23px !important;
+        line-height: 43.57px !important;
+    }
+
+    .course-heading h3 {
+        font-size: 21px !important;
+        line-height: 22.57px !important;
+    }
+
+    .p1p {
+        font-size: 19px !important;
+        line-height: 19px !important;
+    }
+
+    .row1 {
+        flex-basis: 90% !important;
+    }
+
+    /* its a carrer digital marketing section */
+    .carrer-digital-marketing-cards {
+        flex-wrap: wrap !important;
+        justify-content: space-evenly !important;
+    }
+
+    .carrer-digital-marketing-fix-width h3 {
+        font-size: 33px !important;
+        line-height: 43.57px !important;
+    }
+
+    .pp {
+        font-size: 19px !important;
+        margin-left: 0 ! important;
+        text-align: start ! important;
+
+    }
+
+    .cards-row1 {
+        flex-basis: 89% !important;
+    }
+
+    .carrer-digital-marketing-section {
+        padding: 15px !important;
+        box-sizing: border-box !important;
+        width: 104.5% !important;
+    }
+
+    .carrer-digital-marketing-cards {
+        gap: 15px ! important;
+    }
+
+    .cards-row1 {
+        padding: 19px ! important;
+    }
+
+    .ppp {
+        padding-left: 0px ! important;
+        font-size: 18px ! important;
+    }
+
+    .cards-row1 h5 {
+        font-size: 25px !important;
+    }
+
+
+    /* its for certification section */
+    .certification-section-fix-width {
+        flex-direction: column !important;
+    }
+
+    .certification-section {
+        padding: 40px !important;
+        width: 104.5% !important;
+    }
+
+    .certification-cards {
+        width: 105% !important;
+        padding: 5px !important;
+    }
+
+    .jaipur-center-certificate {
+        width: 89% !important;
+        position: relative;
+        left: -41px !important;
+
+    }
+
+    /* its a curriculum section */
+    .curriculum-section{
+        width: 104.5% !important;
+    }
+    .curriculum-menulist ul {
+        flex-wrap: wrap !important;
+    }
+
+    .curriculum-menulist ul div {
+        flex-basis: 41% !important;
+        padding: 16px !important;
+    }
+
+    .digital-marketing-course-subdetail {
+        flex-wrap: wrap !important;
+        width: 79% !important;
+    }
+
+    .digital-marketing-course-subdetail div {
+        flex-basis: 100% !important;
+    }
+
+    .digital-marketing-course-row {
+        padding-left: 2px !important;
+        font-size: 11px !important;
+    }
+
+    .download-curriculum {
+        width: 48% !important;
+        font-size: 15px !important;
+        height: 40px !important;
+    }
+
+    /*learn digital marketing section  */
+    .learn-digital-marketing {
+        background: #F7FAFF;
+        width: 104.5% ! important;
+    }
+
+    .learn-digital-marketing-heading {
+        padding: 15px ! important;
+    }
+
+    .learn-digital-marketing-heading h4 {
+        font-size: 26px !important;
+        line-height: 43.57px !important;
+    }
+
+    .learn-digital-marketing-cards-using-grid {
+        grid-template-columns: repeat(1, 0.5fr) !important;
+        padding: 15px ! important;
+    }
+
+    .learn-digital-marketing-subcards {
+        width: 360px !important;
+    }
+
+    .learn-digital-marketing-button {
+        margin-left: 100px ! important;
+        margin-top: 193px ! important;
+        width: 184px ! important;
+        height: 46px ! important;
+        padding: 10px ! important;
+    }
+
+    /* its a our student section */
+    .our-student-section{
+        width: 104.5% ! important;
+    }
+    .our-student-heading h3 {
+        font-size: 36px ! important;
+        line-height: 38.57px !important;
+    }
+
+    .our-student-inner-section {
+        padding: 20px !important;
+    }
+
+    .our-student-cards {
+        flex-wrap: wrap !important;
+    }
+
+    .our-student-subcards {
+        flex-basis: 330px !important;
+        height: 315px !important;
+    }
+
+    /* its a ready to start section */
+    .ready-to-start-section {
+        width: 104.5% ! important;
+        padding: 18px ! important;
+    }
+
+    .ready-to-start-inner {
+        height: 317px ! important;
+    }
+
+    .ready-to-start-inner::after {
+        content: "";
+        background-image: url(), url() ! important;
+    }
+
+    .ready-to-start-inner-heading h3 {
+        font-size: 30px ! important;
+        line-height: 36.25px ! important;
+    }
+
+    .ready-to-start-inner-heading p {
+        font-size: 17px ! important;
+        line-height: 20px ! important;
+    }
+
+    .ready-to-start-inner-heading button {
+        width: 198px ! important;
+        height: 45px ! important;
+        font-size: 18px ! important;
+    }
+
+    /* its a faqs section */
+    .digital-marketing-course-faqs-section {
+        width: 104.6% ! important;
+    }
+
+    .digital-marketing-course-faqs-heading h3 {
+        font-size: 32px ! important;
+        line-height: 38.57px ! important;
+    }
+
+    .digital-marketing-course-faqs-heading p {
+        font-size: 15px ! important;
+        line-height: 17.57px ! important;
+    }
+    .digital-marketing-course-faqs-box {
+        margin: 10px ! important;
+        width: 94% ! important;
+        height: 200px ! important;
+    }
+    .digital-marketing-course-faqs-subbox-fixwidth {
+        width: 80% ! important;
+    }
+
+    .digital-marketing-course-faqs-button {
+        margin: 10px 0px 3% 16% ! important;
+        width: 50% ! important;
+        height: 43% !important;
+        padding: 7px ! important;
+    }
+ /* its a top company section */
+ .top-company-section{
+    width: 102.5% ! important;
+ }
+ .top-company-inner h4{
+    font-size: 14px !important;
+ }
+ .top-company-inner img{
+    width: 102% !important;
+}
+/* its a footer section */
+.footer-section{
+    width: 104.6% !important;
+}
+.footer-para{
+    padding: 34px !important;
+}
+}
+
+@media only screen and (min-width:376px) and (max-width:425px) {
+
+    /* its for header section  */
+    .header-section {
+        width: 104.6% !important;
+    }
+
+    .header {
+        flex-direction: column;
+    }
+
+    /* its for carrer opportunties section */
+    .carrer-opportunities-section {
+        width: 104.6% !important;
+    }
+
+    .carrer-opportunties {
+        flex-direction: column !important;
+    }
+
+    .carrer-content h1 {
+        font-size: 37px !important;
+        line-height: 44px !important;
+    }
+
+    .carrer-content p {
+        font-size: 20px !important;
+        line-height: 27px !important;
+    }
+
+    .carrer-content ul li {
+        font-size: 21px !important;
+        line-height: 19px !important;
+    }
+
+    .download-button button:nth-child(1) {
+        font-size: 15px !important;
+        line-height: 28px !important;
+        height: 38px !important;
+        padding: 3px !important;
+    }
+
+    .download-button button:nth-child(2) {
+        font-size: 14px !important;
+        line-height: 28px !important;
+        padding: 3px !important;
+    }
+
+    .carrer-form form::after {
+        content: "";
+        display: none;
+    }
+
+    .form-box {
+        top: 34px !important;
+        width: 383px !important;
+    }
+
+    /* its a number and content row */
+    .number-and-content-section {
+        width: 104.6% !important;
+    }
+
+    .number-and-content-row {
+        flex-wrap: wrap;
+    }
+
+    .number-and-content-row {
+        padding-left: 0 !important;
+        ;
+    }
+
+    .column1 {
+        padding: 0px 0px 20px 0px !important;
+        box-sizing: border-box !important;
+        flex-basis: 50% !important;
+    }
+
+    .heading {
+        font-size: 32px !important;
+        line-height: 36.31px !important;
+    }
+
+    .heading-text {
+        font-size: 17px !important;
+        padding-top: 0px !important;
+    }
+
+    /* its a course highlights section */
+    .highlights-course {
+        width: 104.6% !important;
+    }
+
+    .course-content-row1 {
+        justify-content: space-around !important;
+    }
+
+    .course-heading h1 {
+        font-size: 26px !important;
+        line-height: 43.57px !important;
+    }
+
+    .pp1 {
+        font-size: 22px !important;
+        line-height: 23px !important;
+        padding-left: 17px ! important;
+    }
+
+    .course-heading h3 {
+        font-size: 19px !important;
+        line-height: 22.57px !important;
+    }
+
+    .p1p {
+        font-size: 18px !important;
+        line-height: 18px !important;
+    }
+
+    .row1 div img {
+        width: 90px !important;
+        height: 90px !important;
+    }
+
+    .row1 {
+        flex-basis: 93% !important;
+    }
+
+    /* its a carrer digital marketing section */
+    .carrer-digital-marketing-cards {
+        flex-wrap: wrap !important;
+        justify-content: space-evenly !important;
+    }
+
+    .carrer-digital-marketing-fix-width h3 {
+        font-size: 40px !important
+    }
+
+    .pp {
+        font-size: 19px !important;
+        margin-left: 0 ! important;
+        text-align: start ! important;
+
+    }
+
+    .cards-row1 {
+        flex-basis: 100% !important;
+    }
+
+
+
+    .carrer-digital-marketing-section {
+        padding: 15px !important;
+        box-sizing: border-box !important;
+    }
+
+    .carrer-digital-marketing-cards {
+        gap: 15px ! important;
+    }
+
+    .cards-row1 {
+        padding: 19px ! important;
+    }
+
+    .ppp {
+        padding-left: 0px ! important;
+        font-size: 19px ! important;
+    }
+
+    .cards-row1 h5 {
+        font-size: 22px !important;
+    }
+
+
+    /* its for certification section */
+    .certification-section-fix-width {
+        flex-direction: column !important;
+    }
+
+    .certification-section {
+        padding: 40px !important;
+        width: 104.6% !important;
+    }
+
+    .certification-cards {
+        width: 105% !important;
+        padding: 5px !important;
+    }
+
+    .jaipur-center-certificate {
+        width: 89% !important;
+        position: relative;
+        left: -41px !important;
+
+    }
+
+    /* its a curriculum section */
+    .curriculum-menulist ul {
+        flex-wrap: wrap !important;
+    }
+
+    .curriculum-menulist ul div {
+        flex-basis: 41% !important;
+        padding: 16px !important;
+    }
+
+    .digital-marketing-course-subdetail {
+        flex-wrap: wrap !important;
+        width: 81% !important;
+    }
+
+    .digital-marketing-course-subdetail div {
+        flex-basis: 100% !important;
+    }
+
+    .digital-marketing-course-row {
+        padding-left: 2px !important;
+        font-size: 11px !important;
+    }
+
+    .download-curriculum {
+        width: 40% !important;
+        font-size: 14px !important;
+        height: 36px !important;
+    }
+
+    /*learn digital marketing section  */
+    .learn-digital-marketing {
+        background: #F7FAFF;
+        width: 104.6% ! important;
+    }
+
+    .learn-digital-marketing-heading {
+        padding: 15px ! important;
+    }
+
+    .learn-digital-marketing-heading h4 {
+        font-size: 26px !important;
+        line-height: 43.57px !important;
+    }
+
+    .learn-digital-marketing-cards-using-grid {
+        grid-template-columns: repeat(1, 0.5fr) !important;
+        padding: 15px ! important;
+    }
+
+    .learn-digital-marketing-subcards {
+        width: 360px !important;
+    }
+
+    .learn-digital-marketing-button {
+        margin-left: 120px ! important;
+        margin-top: 193px ! important;
+        width: 184px ! important;
+        height: 46px ! important;
+        padding: 10px ! important;
+    }
+
+    /* its a our student section */
+    .our-student-heading h3 {
+        font-size: 36px ! important;
+        line-height: 38.57px !important;
+    }
+
+    .our-student-inner-section {
+        padding: 20px !important;
+    }
+
+    .our-student-cards {
+        flex-wrap: wrap !important;
+    }
+
+    .our-student-subcards {
+        flex-basis: 600px !important;
+    }
+
+    /* ready-to-start-section */
+    .ready-to-start-section {
+        width: 104% ! important;
+        padding: 19px ! important;
+    }
+
+    .ready-to-start-inner {
+        height: 317px ! important;
+    }
+
+    .ready-to-start-inner::after {
+        content: "";
+        background-image: url(), url() ! important;
+    }
+
+    .ready-to-start-inner-heading h3 {
+        font-size: 33px ! important;
+        line-height: 36.25px ! important;
+    }
+
+    .ready-to-start-inner-heading p {
+        font-size: 18px ! important;
+        line-height: 20px ! important;
+    }
+
+    .ready-to-start-inner-heading button {
+        width: 198px ! important;
+        height: 45px ! important;
+        font-size: 18px ! important;
+    }
+
+    /* its a FAQS section */
+    .digital-marketing-course-faqs-section {
+        width: 104.6% ! important;
+    }
+
+    .digital-marketing-course-faqs-heading h3 {
+        font-size: 32px ! important;
+        line-height: 38.57px ! important;
+    }
+
+    .digital-marketing-course-faqs-heading p {
+        font-size: 15px ! important;
+        line-height: 17.57px ! important;
+    }
+
+    .digital-marketing-course-faqs-box {
+        margin: 10px ! important;
+        width: 94% ! important;
+        height: 180px ! important;
+    }
+
+    .digital-marketing-course-faqs-subbox-fixwidth {
+        width: 80% ! important;
+    }
+
+    .digital-marketing-course-faqs-button {
+        margin: 10px 0px 3% 16% ! important;
+        width: 50% ! important;
+        height: 43% !important;
+        padding: 7px ! important;
+    }
+    /* its a top company section */
+    .top-company-inner h4{
+        font-size: 17px !important;
+     }
+     .top-company-inner img{
+        width: 104% !important;
+    }
+    /* its a footer section */
+    .footer-section{
+        width: 104.6% !important;
+    }
+    .footer-para{
+        padding: 34px !important;
+    }
+}
+
+
+
+
+@media only screen and (min-width:426px) and (max-width:768px) {
+
+    /* its for header section  */
+    .header-section {
+        width: 100% ! important;
+    }
+
+    /* its for carrer opportunties section */
+    .carrer-opportunities-section {
+        width: 100% !important;
+    }
+
+    .carrer-opportunties {
+        flex-direction: column !important;
+    }
+
+    .carrer-form form::after {
+        content: "";
+        width: 470px !important;
+        left: -29px !important;
+        top: 50px !important;
+    }
+
+    .form-box {
+        top: 80px !important;
+    }
+
+    /* its a number and content section */
+    .number-and-content-section {
+        width: 100% !important;
+        padding: 20px !important;
+    }
+
+    .number-and-content-row {
+        padding-left: 0 !important;
+        ;
+    }
+
+    .column1 {
+        padding: 0px !important;
+    }
+
+    .heading {
+        font-size: 25px !important;
+        line-height: 36.31px !important;
+    }
+
+    .heading-text {
+        font-size: 15px !important;
+        padding: 0px !important;
+    }
+
+    /* its a course highlights section */
+    .course-content-row1 {
+        justify-content: space-around !important;
+    }
+
+    .course-heading {
+        padding: 5px !important;
+    }
+
+    .course-heading h1 {
+        font-size: 38px !important;
+        line-height: 43.57px !important;
+        padding-left: 18px;
+        padding-top: 15px ! important;
+    }
+
+    .pp1 {
+        font-size: 22px !important;
+        line-height: 23px !important;
+        padding-left: 17px ! important;
+    }
+
+    .course-heading h3 {
+        font-size: 19px !important;
+        line-height: 22.57px !important;
+    }
+
+    .course-content-row1 {
+        gap: 10px !important;
+    }
+
+    .p1p {
+        font-size: 16px !important;
+        line-height: 18px !important;
+    }
+
+    .row1 div img {
+        width: 90px !important;
+        height: 90px !important;
+    }
+
+    .row1 {
+        flex-basis: 44% !important;
+        padding: 10px !important;
+    }
+
+    /* its a carrer digital marketing section */
+    .carrer-digital-marketing-cards {
+        flex-wrap: wrap !important;
+        justify-content: space-evenly !important;
+    }
+
+    .cards-row1 {
+        flex-basis: 40% !important;
+    }
+
+    .carrer-digital-marketing-section {
+        padding: 15px !important;
+        box-sizing: border-box !important;
+    }
+
+    .carrer-digital-marketing-cards {
+        gap: 15px ! important;
+    }
+
+    .cards-row1 {
+        padding: 19px ! important;
+    }
+
+    .ppp {
+        padding-left: 44px ! important;
+        font-size: 20px ! important;
+    }
+
+    .carrer-digital-marketing-fix-width p {
+        text-align: start ! important;
+    }
+
+    .cards-row1 h5 {
+        font-size: 22px !important;
+    }
+
+    .cards-row1 p {
+        font-size: 19px !important;
+        margin-left: 0 ! important;
+    }
+
+    /* its for certification section */
+    .certification-section-fix-width {
+        flex-direction: column !important;
+    }
+
+    .certification-section {
+        padding: 40px !important;
+    }
+
+    .jaipur-center-certificate {
+        width: 80% !important;
+    }
+
+    /* its a curriculum section */
+    .curriculum-menulist ul {
+        flex-wrap: wrap !important;
+    }
+
+    .curriculum-menulist ul div {
+        flex-basis: 26% !important;
+        padding: 10px !important;
+    }
+
+    .digital-marketing-course-subdetail {
+        width: 90% !important;
+    }
+
+    .digital-marketing-course-row {
+        padding-left: 2px !important;
+        font-size: 11px !important;
+    }
+
+    /*learn digital marketing section  */
+    .learn-digital-marketing-heading {
+        padding: 15px ! important;
+    }
+
+    .learn-digital-marketing-cards-using-grid {
+        grid-template-columns: repeat(2, 0.5fr) !important;
+        padding: 15px ! important;
+    }
+
+    .learn-digital-marketing-subcards {
+        width: 360px !important;
+    }
+
+    .learn-digital-marketing-button {
+        margin-left: 288px ! important;
+        margin-top: 25px ! important;
+        width: 184px ! important;
+        height: 46px ! important;
+        padding: 10px ! important;
+    }
+
+    /* its a our student section */
+    .our-student-inner-section {
+        padding: 20px !important;
+    }
+
+    .our-student-cards {
+        flex-wrap: wrap !important;
+    }
+
+    .our-student-subcards {
+        flex-basis: 700px !important;
+    }
+
+    /* ready-to-start-section */
+    .ready-to-start-section {
+        width: 100% ! important;
+        padding: 22px ! important;
+    }
+
+    /* its a FAQS section */
+    .digital-marketing-course-faqs-box {
+        width: 92% !important;
+    }
+
+    .digital-marketing-course-faqs-subbox-fixwidth {
+        width: 84% !important;
+    }
+     /* its a top company section */
+     .top-company-inner h4{
+        font-size: 32px !important;
+     }
+     .top-company-inner img{
+        width: 100% !important;
+    }
+    /* its a footer section */
+}
+
+@media only screen and (min-width:769px) and (max-width:1024px) {
+
+    /* its for header section  */
+    .header-section {
+        width: 100% !important;
+    }
+
+    /* its for carrer opportunties section */
+    .carrer-opportunities-section {
+        width: 100% !important;
+    }
+
+    .carrer-content h1 {
+        font-size: 44px !important;
+        line-height: 53px !important;
+    }
+
+    .carrer-content p {
+        font-size: 20px !important;
+        line-height: 26px !important;
+    }
+
+    .carrer-content ul li {
+        font-size: 20px !important;
+        line-height: 26px !important;
+    }
+
+    .download-button button:nth-child(1) {
+        font-size: 15px !important;
+        line-height: 28px !important;
+    }
+
+    .download-button button:nth-child(2) {
+        font-size: 14px !important;
+        line-height: 28px !important;
+    }
+
+    .carrer-form form::after {
+        content: "";
+        width: 470px !important;
+        left: 0px !important;
+    }
+
+    /* its a number and content section */
+    .number-and-content-section {
+        width: 100% !important;
+        padding: 20px !important;
+    }
+
+    .heading-text {
+        padding: 3px ! important;
+    }
+
+    /* its a course highlights section */
+    .course-content-row1 {
+        justify-content: space-around !important;
+    }
+
+    .course-heading h1 {
+        font-size: 38px !important;
+        line-height: 43.57px !important;
+        padding-left: 27px;
+    }
+
+    .pp1 {
+        font-size: 25px !important;
+        line-height: 23px !important;
+        padding-left: 29px ! important;
+    }
+
+    .course-heading h3 {
+        font-size: 22px !important;
+        line-height: 26.57px !important;
+    }
+
+    .course-content-row1 {
+        gap: 10px !important;
+    }
+
+    .p1p {
+        font-size: 20px !important;
+        line-height: 18px !important;
+    }
+
+    .row1 div img {
+        width: 90px !important;
+        height: 90px !important;
+    }
+
+
+    .row1 {
+        flex-basis: 42% !important;
+    }
+
+    /* carrer-digital-marketing-section */
+    .carrer-digital-marketing-section {
+        padding: 15px !important;
+        box-sizing: border-box !important;
+    }
+
+    .carrer-digital-marketing-cards {
+        gap: 15px ! important;
+    }
+
+    .cards-row1 {
+        padding: 19px ! important;
+    }
+
+    .cards-row1 p {
+        font-size: 19px !important;
+    }
+
+    /* its a certification section */
+    .certification-section {
+        padding: 40px !important;
+    }
+
+    .jaipur-center-certificate {
+        width: 75% !important;
+    }
+
+    /* its a curriculum section */
+    .curriculum-menulist ul li a {
+        font-size: 16px !important;
+        padding: 28px ! important;
+    }
+
+    .digital-marketing-course-subdetail {
+        padding: 10px !important;
+        width: 89% !important;
+    }
+
+    .digital-marketing-course-row {
+        padding-left: 5px !important;
+        font-size: 15px !important;
+    }
+
+    /*learn digital marketing section  */
+    .learn-digital-marketing-heading {
+        padding: 15px ! important;
+    }
+
+    .learn-digital-marketing-cards-using-grid {
+        grid-template-columns: repeat(2, 0.5fr) !important;
+        padding: 15px ! important;
+    }
+
+    .learn-digital-marketing-button {
+        margin-left: 352px ! important;
+        margin-top: 58px ! important;
+        width: 200px ! important;
+        height: 51px ! important;
+        padding: 10px ! important;
+    }
+
+    /* our-student-section */
+    .our-student-inner-section {
+        padding: 20px !important;
+    }
+
+    .our-student-cards {
+        justify-content: space-evenly !important;
+    }
+
+    .our-student-subcards {
+        flex-basis: 474px !important;
+    }
+
+    /* ready-to-start-section */
+
+    .ready-to-start-section {
+        width: 100% ! important;
+        padding: 22px ! important;
+    }
+
+    /* its faqs section */
+    .digital-marketing-course-faqs-subbox-fixwidth {
+        width: 70% !important;
+    }
+    /* its a top company section */
+    .top-company-inner img{
+        width: 100% !important;
+    }
+    /* its a footer section */
+}
